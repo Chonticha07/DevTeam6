@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Tahoma, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #fff0e6, #ffe0d2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+h1 {
+    text-align: center;
+    color: #e85d26;
+    margin-bottom: 15px;
+    font-size: 27px;
+}
+
+h2 {
+    text-align: center;
+    color: #777;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+label {
+    display: inline-block;
+    color: #444;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="tel"],
+input[type="email"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    border-color: #f07845;
+    box-shadow: 0 0 5px rgba(240,120,69,0.3);
+}
+
+input[type="radio"] {
+    accent-color: #e85d26;
+    margin: 10px 5px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #ff854f, #e85d26);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d94b1b;
+    transform: translateY(-2px);
+}
